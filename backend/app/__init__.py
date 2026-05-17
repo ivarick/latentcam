@@ -1,0 +1,1 @@
+"""LatentCam backend package."""

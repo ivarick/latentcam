@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node / web tooling
+node_modules/
+.next/
+out/
+dist/
+.expo/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime output
+logs/
+test-results/
+sessions/
+*.log
+
+# LatentCam generated artifacts
+backend/app/artifacts/sessions/
+backend/app/artifacts/**/*.sqlite
+backend/app/artifacts/**/*.db
+backend/app/artifacts/**/*.npy
+backend/app/artifacts/**/*.npz
+backend/app/artifacts/**/*.pkl
+backend/app/artifacts/**/*.joblib
+backend/app/artifacts/**/*.jpg
+backend/app/artifacts/**/*.jpeg
+backend/app/artifacts/**/*.png
+
+# Captures / recordings
+*.mp4
+*.webm
+*.mov
+*.avi
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
